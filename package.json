@@ -4,11 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "preview": "vite preview",
-    "start": "node build/server.js",
+    "start": "node init && node build/server.js",
     "formate": "prettier . --write .",
-    "build": "vite build"
+    "build": "node init && vite build"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -26,7 +26,7 @@
     "@vitejs/plugin-react": "^3.1.0",
     "autoprefixer": "^10.4.23",
     "prettier": "2.8.8",
-    "sass": "^1.96.0",
+    "sass": "^1.97.0",
     "typescript": "^4.9.5",
     "vite": "^4.5.14",
     "vite-plugin-browser-sync": "^1.0.7",
